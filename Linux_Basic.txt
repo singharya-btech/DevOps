@@ -1,1 +1,13 @@
-
+•	mkdir :- used to create directories
+•	touch :- Create a Blank/Empty file
+•	mv :- move or rename file
+•	ls :- Used to list directories
+•	cat :- Display file content on terminal
+•	head :- return the specific number of lines from the top
+•	tail :- return the specific number of lines from the last
+•	grep :- Search for a string within an output.
+•	zip :- Zip file in linux
+•	unzip :- Unzip file in linux
+•	wget :- used for direct download file from the internet.
+•	chmod :- Used to change file permissions.
+•	export :- Used to set Environment variable to linux
